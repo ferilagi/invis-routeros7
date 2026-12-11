@@ -6,7 +6,7 @@ This extrasmall image was created for **TEST PURPOSE** only!
 
 ### Create your own `Dockerfile`
 
-List of all available tags is [here](https://hub.docker.com/r/ferilagi/invis-routeros7/tags/),
+List of all available tags is [here](https://hub.docker.com/r/ferilagi/ros7/tags/),
 `latest` will be used by default.
 
 ### Use image from docker hub
@@ -43,7 +43,10 @@ services:
 ```
 
 Now you can connect to your RouterOS container via VNC protocol
-(on localhost 5900 port) and via SSH (on localhost 1222 port).
+(on localhost 5900 port) and via winbox (on 8291 port ), SSH access disable by default if u not define the port.
+
+## Winbox
+from version 7.25 onward, winbox 3.xx cant access the router os itself, so use winbox 4.xx instead
 
 ## List of exposed ports
 
